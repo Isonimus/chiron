@@ -1,0 +1,50 @@
+{
+  "name": "@isonimus/chiron",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A local-only coding mentor. Reads your own AI-assistant transcripts + git history, finds where your craft is Strong / Solid / Growing, and produces evidence-cited ~2h learning roadmaps. Your work is the curriculum.",
+  "bin": {
+    "chiron": "bin/chiron.mjs"
+  },
+  "files": [
+    "bin",
+    "prompts",
+    ".claude/commands"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "ingest": "node bin/extract-trail.mjs",
+    "lint": "prettier --check \"**/*.{md,mjs,json}\"",
+    "format": "prettier --write \"**/*.{md,mjs,json}\""
+  },
+  "keywords": [
+    "developer-growth",
+    "coaching",
+    "mentor",
+    "self-improvement",
+    "ai-transcripts",
+    "claude-code",
+    "code-review",
+    "learning-roadmap",
+    "skills-assessment",
+    "local-first"
+  ],
+  "author": "Iker Laforga",
+  "license": "MIT",
+  "homepage": "https://github.com/Isonimus/chiron#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Isonimus/chiron.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Isonimus/chiron/issues"
+  },
+  "devDependencies": {
+    "prettier": "^3.8.3"
+  }
+}

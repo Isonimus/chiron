@@ -1,0 +1,7 @@
+node_modules/
+*.tgz
+.env
+
+# Chiron's data store is global (~/.chiron/) and local-only — never committed.
+# Nothing in this repo should hold a developer's extracted trail or profile.
+.chiron/
